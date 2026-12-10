@@ -123016,7 +123016,7 @@ r=m.a.c.length
 q=t.QX
 p=J.eF(r,q)
 for(o=0;o<r;++o){n=J.m(m.a.c[o],"avgPrice")
-n=J.a1(n==null?0:n)
+n=B.c.t(A.ac(n==null?0:n),2)
 p[o]=new A.ap(new A.aR(n,B.D,B.x),s)}m.z=p
 r=m.a.c.length
 p=J.eF(r,q)
